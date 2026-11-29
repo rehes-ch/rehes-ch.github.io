@@ -24,6 +24,18 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.lang === lang);
     });
+
+    const upper = lang.toUpperCase();
+    const pdfHref = `REHES-Newsletter-Issue-2-2026-${upper}.pdf`;
+    document.querySelectorAll(".nl-pdf-link").forEach((a) => {
+      a.setAttribute("href", pdfHref);
+      if (!a.hasAttribute("data-i18n")) {
+        a.textContent = `PDF (${upper}) ↓`;
+      }
+    });
+    document.querySelectorAll(".nl-web-link").forEach((a) => {
+      a.setAttribute("href", `newsletter-2-2026.html?lang=${lang}`);
+    });
   };
 
   const urlLang = new URLSearchParams(window.location.search).get("lang");
