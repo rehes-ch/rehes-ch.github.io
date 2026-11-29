@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REHES Newsletter — Issue 2 / 2026 (December 2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --paper: #FFFFFF;
+      --ink: #14171F;
+      --muted: #4B5160;
+      --soft: #6F7585;
+      --border: #E2DFD7;
+      --red: #D51E24;
+      --navy: #0F274D;
+      --serif: 'Newsreader', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.86rem;
+    }
+
+    .topbar a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .topbar-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .print-btn {
+      background: var(--red);
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 5px;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 36px auto 64px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-top: 6px solid var(--red);
+      padding: 56px 60px;
+      box-shadow: 0 10px 30px rgba(20, 23, 31, 0.06);
+    }
+
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 30px;
+    }
+
+    .masthead-mark {
+      display: inline-block;
+      border: 2px solid var(--red);
+      color: var(--red);
+      font-weight: 800;
+      font-size: 1.45rem;
+      letter-spacing: 0.14em;
+      padding: 4px 12px;
+      border-radius: 4px;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .masthead-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .masthead-meta {
+      text-align: right;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--soft);
+      line-height: 1.6;
+    }
+
+    .masthead-meta strong {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      color: var(--red);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .toc-box {
+      background: var(--bg);
+      border-left: 3px solid var(--navy);
+      padding: 18px 22px;
+      margin-bottom: 34px;
+    }
+
+    .toc-box h2 {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      margin: 0 0 10px;
+    }
+
+    .toc-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      columns: 2;
+      column-gap: 24px;
+    }
+
+    .toc-list li { margin-bottom: 4px; }
+
+    h2.section-title {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin: 38px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 22px 0 6px;
+    }
+
+    p {
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .muted { color: var(--muted); }
+
+    ul.items {
+      margin: 10px 0 18px;
+      padding-left: 20px;
+    }
+
+    ul.items li {
+      margin-bottom: 10px;
+      font-size: 0.94rem;
+    }
+
+    a {
+      color: var(--navy);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover { color: var(--red); }
+
+    .callout {
+      background: #FDF1F1;
+      border: 1px solid #F2C9CB;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 22px 0;
+    }
+
+    .callout-navy {
+      background: #EEF2F8;
+      border: 1px solid #CFD9EB;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 22px 0;
+    }
+
+    .sig {
+      margin-top: 20px;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .nl-footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 2px solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--soft);
+    }
+
+    @media (max-width: 720px) {
+      .sheet { padding: 32px 22px; margin: 16px; }
+      .masthead { flex-direction: column; }
+      .masthead-meta { text-align: left; }
+      .toc-list { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .topbar { display: none; }
+      .sheet {
+        margin: 0;
+        max-width: none;
+        border: none;
+        border-top: 4px solid var(--red);
+        box-shadow: none;
+        padding: 20px 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a href="index.html">← Back to REHES Website</a>
+    <div class="topbar-actions">
+      <span>Issue 2 / 2026 · 1 December 2026</span>
+      <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="masthead">
+      <div>
+        <div class="masthead-mark">REHES</div>
+        <p class="masthead-sub">Research on Higher Education and Science in Switzerland</p>
+      </div>
+      <div class="masthead-meta">
+        <strong>Newsletter</strong>
+        Issue 2 / 2026<br />
+        1 December 2026
+      </div>
+    </header>
+
+    <nav class="toc-box" aria-label="In this issue">
+      <h2>In this issue</h2>
+      <ul class="toc-list">
+        <li>Welcome</li>
+        <li>Network News &amp; New Website</li>
+        <li>Policy Watch: Switzerland &amp; Erasmus+</li>
+        <li>Community Highlights &amp; Autumn Reads</li>
+        <li>Upcoming 2027 Conferences</li>
+        <li>Funding Calls &amp; Deadlines</li>
+        <li>Call for Contributions (Issue 1 / 2027)</li>
+      </ul>
+    </nav>
+
+    <h2 class="section-title">Welcome</h2>
+    <p>Dear colleagues, dear REHES members,</p>
+    <p>
+      As 2026 draws to a close, I am pleased to share the second REHES newsletter of the year. Since our August issue — which brought together 167 publications from across our community — the network has continued to grow in visibility and momentum. In late September, our LinkedIn page passed 300 followers, we launched a third recurring editorial format, and we are now unveiling a new standalone REHES community website designed to keep our archive, member directory, and dispatches easy to navigate and up to date.
+    </p>
+    <p>
+      December is also a pivotal moment for Swiss higher education policy. In this issue, we follow up directly on our August Policy Watch as the National Council prepares for its decisive vote on Switzerland's full re-association with Erasmus+ from 2027. Alongside this, you will find highlights from autumn events across the network, curated reads and listens from our LinkedIn series, and a forward-looking calendar of 2027 conferences and winter SNSF funding deadlines.
+    </p>
+    <p>
+      Thank you for your engagement throughout this year. I wish you a calm and restorative December and look forward to continuing our shared work in 2027.
+    </p>
+    <p class="sig">
+      With warm regards,<br />
+      <strong>Pınar Eldemir</strong><br />
+      Coordinator, REHES (Università della Svizzera italiana)
+    </p>
+
+    <h2 class="section-title">Network News</h2>
+
+    <h3>A new standalone home for REHES online</h3>
+    <p>
+      To make the network's history, member directory, conference archives (REHES I–VII), research mappings, and newsletters easier to browse and update independently, we have launched a new multilingual REHES community website in <strong>DE, FR, IT, and EN</strong> at <a href="https://rehes-ch.github.io/" target="_blank" rel="noopener"><strong>rehes-ch.github.io</strong></a>. Everything from our legacy UZH portal (<a href="https://www.rehes.uzh.ch/en.html" target="_blank" rel="noopener">rehes.uzh.ch</a>) has been preserved in one searchable interface, complete with a direct <em>Become a Member</em> form and our full 2020–2026 newsletter archive.
+    </p>
+
+    <h3>300+ followers on LinkedIn &amp; a third recurring format</h3>
+    <p>
+      In late September, the <a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">REHES LinkedIn page</a> crossed 300 followers. Following a brief autumn pause in October, our regular programming is back in full swing across three recurring series:
+    </p>
+    <ul class="items">
+      <li><strong>#REHESMondayReads</strong> — three curated academic papers each Monday from Swiss and international higher education and science studies literature.</li>
+      <li><strong>#REHESWeeklyTuesday</strong> — a weekly round-up of academic vacancies, funding calls, policy updates, and events.</li>
+      <li><strong>#REHESMonthlyReadsAndListens</strong> <em>(new)</em> — a monthly spotlight pairing two essential books and two podcasts exploring global higher education, governance, and academic life.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>Co-coordination &amp; Working Groups — Join Us in 2027</strong><br />
+      REHES continues to look for a <strong>co-coordinator</strong> to help shape the network's next phase, as well as members interested in contributing to our <strong>newsletter</strong>, <strong>communications/LinkedIn</strong>, and <strong>calls-monitoring</strong> working groups. If you would like to get involved — even with a small recurring role — please write to <a href="mailto:pinar.eldemir@usi.ch">pinar.eldemir@usi.ch</a>.
+    </div>
+
+    <h2 class="section-title">Policy Watch: Switzerland and Erasmus+</h2>
+    <div class="callout-navy">
+      <p style="margin-bottom:10px;">
+        <strong>The decisive December vote:</strong> Following up on our August Policy Watch, Switzerland's pathway back to full programme-country status in <strong>Erasmus+ from 2027</strong> has reached its final parliamentary threshold.
+      </p>
+      <ul class="items" style="margin-bottom:0;">
+        <li><strong>Council of States approval:</strong> On 1 October 2026, the Council of States (<em>Ständerat</em>) voted in favour of the financial dispatch for Switzerland's participation in Erasmus+ (23 votes to 18, with 3 abstentions).</li>
+        <li><strong>National Council decision in December:</strong> After receiving a positive recommendation from its Finance Committee in mid-October, the National Council (<em>Nationalrat</em>) is scheduled to hold its final vote this month (December 2026).</li>
+        <li><strong>Institutional readiness:</strong> The European Commission has formally approved <strong>Movetia's accreditation</strong> as Switzerland's Erasmus+ National Agency, and dozens of Swiss higher education institutions have secured their <strong>Erasmus Charter for Higher Education (ECHE)</strong>. While the EU has already listed Switzerland in the 2027 Programme Guide, full participation remains conditional on this month's parliamentary funding approval.</li>
+      </ul>
+    </div>
+
+    <h2 class="section-title">Community Highlights &amp; Autumn Reads</h2>
+    <p class="muted">A selection of recent Swiss higher education events, podcasts, and readings shared across REHES channels this autumn.</p>
+
+    <h3>Events &amp; Podcasts from CHESS (UZH)</h3>
+    <ul class="items">
+      <li><strong>Public Trust in Scientists (26 November 2026, UZH):</strong> Dr. Viktoria Cologna and Prof. Dr. Niels G. Mede presented findings from their 68-country global survey and learnings for Switzerland, followed by a roundtable with Dr. Philipp Burkard, Prof. Dr. Sonia I. Seneviratne, and Prof. Dr. Elisabeth Stark.</li>
+      <li><strong>Digital Sovereignty in Higher Education (4 November 2026):</strong> Prof. Dr. Matthias Stürmer's CHESS lecture on digital sovereignty is now available as a podcast via the <a href="https://www.chess.uzh.ch/" target="_blank" rel="noopener">CHESS lecture podcast archive</a>.</li>
+    </ul>
+
+    <h3>Highlights from #REHESMondayReads &amp; #REHESMonthlyReadsAndListens</h3>
+    <ul class="items">
+      <li><strong>Swiss Education Report 2026:</strong> Wolter, S. C., Denzler, S., Diem, A., et al. (2026), published by SKBF/CSRE — an essential reference point for monitoring trajectories across all levels of the Swiss education and higher education system.</li>
+      <li><strong>Student Well-being &amp; Trajectories in Switzerland:</strong> Ozamiz-Etxebarria et al. (2026), <em>"University students' perspectives on stigma in Swiss higher education"</em> (<em>Frontiers in Education</em>); and Susanne Edler's sequence analysis of educational trajectories in Switzerland using Swiss Household Panel (SHP) data (1999–2023).</li>
+      <li><strong>Books to Watch:</strong> Joshua Travis Brown (2025), <em>Capitalizing on College</em> (Oxford University Press); and Brøgger, Moscovitz, Robertson &amp; Lee (eds., 2026), <em>World Yearbook of Education 2026</em> (Routledge).</li>
+      <li><strong>Podcast Pick:</strong> <em>The World of Higher Education</em> — featuring conversations with Simon Marginson (S4 E20) and <em>The Half-Time Show</em> (S4 E35).</li>
+    </ul>
+
+    <h2 class="section-title">Upcoming 2027 Conferences</h2>
+    <p class="muted">Key European and international conferences in higher education, educational research, and science policy for your 2027 calendar. Please verify exact deadlines at each organiser's website.</p>
+    <ul class="items">
+      <li><strong>ECER 2027 — University of Debrecen, Hungary (31 August – 3 September 2027; Emerging Researchers' Conference 30 August):</strong> Theme: <em>"Learning Communities and Shared Futures in Education"</em>. <strong>Abstract submission opens today, 1 December 2026</strong>; deadline <strong>31 January 2027</strong> (<a href="https://eera-ecer.de/" target="_blank" rel="noopener">eera-ecer.de</a>).</li>
+      <li><strong>Eu-SPRI Thematic Conference 2027 — University of Vaasa, Finland (14–16 April 2027; Early Career Conference 13 April):</strong> Theme: <em>"Transformative Innovation in Times of Tensions"</em> (<a href="https://euspri-forum.eu/" target="_blank" rel="noopener">euspri-forum.eu</a>).</li>
+      <li><strong>Eu-SPRI Annual Conference 2027 — The Hague, Netherlands (9–11 June 2027):</strong> Hosted by TNO VECTOR Centre and Leiden University. Theme: <em>"Stepping up innovation while balancing values, endogenous capabilities, and geopolitical risks"</em> (<a href="https://euspri-forum.eu/" target="_blank" rel="noopener">euspri-forum.eu</a>).</li>
+      <li><strong>EAIR 2027 Annual Forum — Politecnico di Milano, Milan, Italy (25–27 August 2027):</strong> Track announcements and call for proposals rolling out via <a href="https://the-eair.org/" target="_blank" rel="noopener">the-eair.org</a>.</li>
+      <li><strong>CHER 2027 Annual Conference:</strong> Following the 2026 conference in Catania, details on the 2027 host institution and call for proposals are expected in spring 2027 (<a href="https://www.cher-highered.org/" target="_blank" rel="noopener">cher-highered.org</a>).</li>
+    </ul>
+
+    <h2 class="section-title">Funding Calls &amp; Deadlines (Winter 2026–2027)</h2>
+    <p class="muted">Selected Swiss National Science Foundation (SNSF) deadlines closing between January and February 2027 (<a href="https://www.snf.ch/" target="_blank" rel="noopener">snf.ch</a>).</p>
+    <ul class="items">
+      <li><strong>National Research Programmes — NRP 85, NRP 86 &amp; NRP 87:</strong> Full application deadline <strong>19 January 2027 (17:00 CET)</strong>. Covers NRP 85 (<em>Mental Health of Adolescents</em>), NRP 86 (<em>Digital Resilience of Critical Infrastructures</em>), and NRP 87 (<em>Deglobalisation and Supply Chain Resilience</em>).</li>
+      <li><strong>SNSF Scientific Image Competition 2027:</strong> Deadline <strong>1 February 2027</strong> — open to researchers in Switzerland showcasing scientific work and academic life visually.</li>
+      <li><strong>SNSF Postdoc.Mobility:</strong> Deadline <strong>2 February 2027 (17:00 CET)</strong>. Note that this cycle runs during the transitional phase ahead of the SNSF's upcoming postdoc funding reform.</li>
+      <li><strong>Indo-Swiss Research Framework ("Explore" Grant):</strong> Deadline <strong>26 February 2027 (17:00 CET)</strong> — supports 9–12 month exploratory collaborations between researchers in Switzerland and India.</li>
+      <li><strong>Rolling SNSF Instruments (always open):</strong> <em>Scientific Exchanges</em> (apply at least 4 months prior to event), <em>Agora</em> (science communication), and <em>Open Access Book Publications</em>.</li>
+    </ul>
+
+    <h2 class="section-title">Get Involved &amp; Next Issue</h2>
+    <p>
+      Our first newsletter of 2027 is planned for <strong>Spring 2027</strong>. If you have new publications (late 2026 or 2027), newly funded projects, calls for papers, conference reports, vacancies, or policy developments you would like to share with the Swiss higher education research community, please send them in at any time.
+    </p>
+    <ul class="items">
+      <li><strong>Send contributions &amp; membership inquiries:</strong> <a href="mailto:pinar.eldemir@usi.ch">pinar.eldemir@usi.ch</a></li>
+      <li><strong>Subscribe to the mailing list:</strong> <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener">chess.lists.uzh.ch/sympa/info/rehes-ch</a></li>
+      <li><strong>Follow on LinkedIn:</strong> <a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">REHES — Research on Higher Education and Science</a></li>
+      <li><strong>Network website (DE / FR / IT / EN):</strong> <a href="https://rehes-ch.github.io/" target="_blank" rel="noopener">rehes-ch.github.io</a> (legacy archive: <a href="https://www.rehes.uzh.ch/en.html" target="_blank" rel="noopener">rehes.uzh.ch</a>)</li>
+    </ul>
+
+    <footer class="nl-footer">
+      <span>REHES — Research on Higher Education and Science in Switzerland</span>
+      <span>Issue 2 / 2026 · 1 December 2026 · Edited by Pınar Eldemir</span>
+    </footer>
+  </main>
+
+  <script>
+    if (new URLSearchParams(window.location.search).get("print") === "1") {
+      window.addEventListener("load", () => window.print());
+    }
+  </script>
+</body>
+</html>
