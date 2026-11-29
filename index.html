@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REHES — Research on Higher Education and Science in Switzerland</title>
+  <meta name="description" content="REHES (Research on Higher Education and Science in Switzerland) is the national network connecting researchers studying Swiss higher education, science policy, and academic institutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span data-i18n="utilityTagline">Swiss Research Network · Research on Higher Education and Science in Switzerland</span>
+      <div class="utility-links">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="de">DE</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="it">IT</button>
+          <button class="lang-btn active" data-lang="en">EN</button>
+        </div>
+        <a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">LinkedIn (300+)</a>
+        <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener">Mailing List</a>
+        <a href="https://www.chess.uzh.ch/" target="_blank" rel="noopener">CHESS UZH</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="REHES Home">
+        <span class="brand-mark">REHES</span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brandTitle">Research on Higher Education &amp; Science</span>
+          <span class="brand-sub" data-i18n="brandSub">Switzerland · National Research Network</span>
+        </span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">Menu</button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#newsletters" data-i18n="navNewsletters">Newsletters</a>
+        <a href="#conferences" data-i18n="navConferences">Conferences</a>
+        <a href="#members" data-i18n="navMembers">Members</a>
+        <a href="#news" data-i18n="navNews">News &amp; Events</a>
+        <a href="#resources" data-i18n="navResources">Research &amp; Links</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <button type="button" class="btn btn-primary btn-sm open-member-modal" data-i18n="becomeMemberBtn">Become a Member</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker"><span class="kicker-dot"></span> <span data-i18n="heroKicker">Swiss Research Network · Est. 2019</span></div>
+        <h1 data-i18n="heroTitle">Research on Higher Education and Science in Switzerland</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          REHES is a bottom-up national network uniting researchers across cantonal universities, federal institutes of technology, universities of applied sciences, universities of teacher education, and research institutes to strengthen academic self-observation and dialogue in Switzerland.
+        </p>
+        <div class="hero-actions">
+          <a href="newsletter-2-2026.html" class="btn btn-primary" data-i18n="ctaNewsletter">Read Newsletter Issue 2 / 2026</a>
+          <a href="REHES-Newsletter-Issue-2-2026.pdf" download class="btn btn-navy" data-i18n="ctaDownloadPdf">Download Issue 2 (PDF)</a>
+          <button type="button" class="btn btn-outline open-member-modal" data-i18n="becomeMemberBtn">Become a Member</button>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-item">
+            <span class="stat-value">67</span>
+            <span class="stat-label" data-i18n="statMembers">Listed Network Members</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">7</span>
+            <span class="stat-label" data-i18n="statConferences">Annual REHES Conferences</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">167+</span>
+            <span class="stat-label" data-i18n="statOutputs">Member Outputs (2025–26)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">300+</span>
+            <span class="stat-label" data-i18n="statLinkedin">LinkedIn Community</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="spotlight-card" aria-label="Latest Newsletter">
+        <span class="spotlight-badge" data-i18n="spotlightBadge">New · 1 December 2026</span>
+        <h2 data-i18n="spotlightTitle">REHES Newsletter<br />Issue 2 / 2026</h2>
+        <p data-i18n="spotlightDesc">Our winter issue closing 2026 and looking ahead to 2027 across the Swiss higher education and science landscape.</p>
+        <ul class="spotlight-list">
+          <li data-i18n="spotlightItem1">Policy Watch: Switzerland &amp; Erasmus+ ahead of the December National Council vote</li>
+          <li data-i18n="spotlightItem2">Community Milestone: 300+ followers on LinkedIn &amp; #REHESMonthlyReadsAndListens</li>
+          <li data-i18n="spotlightItem3">Upcoming 2027 Conferences: ECER, EAIR, Eu-SPRI &amp; Swiss HE events</li>
+          <li data-i18n="spotlightItem4">Winter SNSF Deadlines: NRP 85–87, Postdoc.Mobility &amp; Indo-Swiss Explore</li>
+        </ul>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="newsletter-2-2026.html" class="btn btn-primary" style="flex:1;" data-i18n="spotlightCta">Open Full Issue 2 / 2026 →</a>
+          <a href="REHES-Newsletter-Issue-2-2026.pdf" download class="btn btn-outline">PDF ↓</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About, Position Paper & Principles -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="aboutKicker">Origin &amp; Mandate</span>
+          <h2 data-i18n="aboutTitle">About REHES, Position Paper &amp; Principles</h2>
+        </div>
+        <p class="section-desc" data-i18n="aboutDesc">
+          Originating from the Competence Center for Higher Education and Science Studies (CHESS) at the University of Zurich, REHES connects researchers across all Swiss higher education sectors.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="meta-tag" data-i18n="bgTag">Background</span>
+          <h3 data-i18n="bgTitle">Origins in CHESS (UZH)</h3>
+          <p data-i18n="bgP1">
+            REHES originates from the project "Research on Higher Education and Science in Switzerland" of the Competence Center for Higher Education and Science Research (CHESS) of the University of Zurich. This project came to the conclusion that research on Swiss higher education and science is, on the one hand, weakly institutionalised and, on the other hand, currently confronted with increased and partly contradictory environmental expectations.
+          </p>
+          <p data-i18n="bgP2">
+            These two aspects make an increased self-observation capacity of the higher education sector desirable from both a scientific and a higher education policy perspective. In the final report of the project, CHESS proposed to promote a bottom-up organisation of Swiss researchers.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="meta-tag" data-i18n="estTag">Network Foundation</span>
+          <h3 data-i18n="estTitle">Establishment of the REHES Network</h3>
+          <p data-i18n="estP1">
+            The CHESS proposal was well received and led to the establishment of the network "Research on Higher Education and Science" (REHES). The network includes researchers from across Swiss cantonal universities, federal institutes of technology, universities of applied sciences, universities of teacher education, and independent research organisations.
+          </p>
+          <p data-i18n="estP2">
+            In addition to annual national conferences and workshops, REHES members developed a 2020 Position Paper outlining thematic priorities and institutionalisation pathways, and adopted a Declaration of Principles (2020, updated 2022) establishing REHES as a dynamic, open network.
+          </p>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top: 24px;" id="documentsGrid"></div>
+
+      <div class="formats-grid">
+        <div class="format-card">
+          <span class="format-tag">#REHESMondayReads</span>
+          <p data-i18n="formatMonday">Three curated academic reads each Monday from Swiss and international higher education and science studies literature.</p>
+        </div>
+        <div class="format-card">
+          <span class="format-tag">#REHESWeeklyTuesday</span>
+          <p data-i18n="formatTuesday">A weekly round-up of academic positions, funding calls, policy news, and upcoming conferences across Switzerland and Europe.</p>
+        </div>
+        <div class="format-card">
+          <span class="format-tag">#REHESMonthlyReadsAndListens</span>
+          <p data-i18n="formatMonthly">A monthly spotlight pairing two essential books and two podcasts on global higher education, research policy, and academic life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletters -->
+  <section class="section" id="newsletters">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="nlKicker">Publications &amp; Dispatches</span>
+          <h2 data-i18n="nlTitle">REHES Newsletter &amp; Archive</h2>
+        </div>
+        <p class="section-desc" data-i18n="nlDesc">
+          The REHES newsletter appears two to three times a year and is distributed via the community mailing list and LinkedIn. All issues from 2020 to 2026 are archived below.
+        </p>
+      </div>
+
+      <div class="newsletter-featured">
+        <article class="card" style="border-top: 3px solid var(--red);">
+          <span class="meta-tag meta-tag-red">Issue 2 / 2026 · 1 December 2026</span>
+          <h3>Winter 2026 Dispatch &amp; Looking Ahead to 2027</h3>
+          <p>
+            Covers the decisive December parliamentary vote on Switzerland's Erasmus+ association, our 300+ LinkedIn milestone and new <code>#REHESMonthlyReadsAndListens</code> format, recent CHESS lectures &amp; podcasts, curated autumn reads, upcoming 2027 conferences (ECER, EAIR, Eu-SPRI), and SNSF winter deadlines.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+            <a href="newsletter-2-2026.html" class="btn btn-primary btn-sm">Read Web Edition →</a>
+            <a href="REHES-Newsletter-Issue-2-2026.pdf" download class="btn btn-navy btn-sm">Download Complete PDF ↓</a>
+          </div>
+        </article>
+
+        <article class="card" style="border-top: 3px solid var(--navy);">
+          <span class="meta-tag">Issue 1 / 2026 · August 2026</span>
+          <h3>167 Member Publications &amp; New Coordination</h3>
+          <p>
+            Gathers 167 scholarly contributions from REHES members across English (115), German (32), and French (20), alongside an <em>In Memoriam</em> tribute to Prof. Dr. Katja Rost (1976–2026), project spotlights (New Innovation Models, HyPES, PATHWAYS, ZEPPELIN), and the launch of weekly LinkedIn formats.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+            <a href="mailto:pinar.eldemir@usi.ch?subject=REHES%20Newsletter%20Contribution" class="btn btn-outline btn-sm">Submit a Contribution</a>
+            <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="ctaMailingList">Subscribe to Mailing List</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="font-family:var(--font-serif); font-size:1.3rem; margin: 0 0 14px;" data-i18n="nlArchiveTitle">Historical Newsletter Archive (2020–2024 · UZH PDFs)</h3>
+      <div class="newsletter-archive-grid" id="newsletterArchiveGrid"></div>
+    </div>
+  </section>
+
+  <!-- Conferences -->
+  <section class="section section-alt" id="conferences">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="confKicker">Annual National Meetings</span>
+          <h2 data-i18n="confTitle">REHES Conferences (2019–2025)</h2>
+        </div>
+        <p class="section-desc" data-i18n="confDesc">
+          Since the founding workshop in Bern in September 2019, REHES conferences have rotated across Swiss higher education institutions as a forum for dialogue, critical discussion, and the annual assembly.
+        </p>
+      </div>
+
+      <div class="conf-layout">
+        <div class="conf-tabs" id="confTabs" role="tablist" aria-label="REHES Conference Editions"></div>
+        <div class="conf-detail" id="confDetail" role="tabpanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Members -->
+  <section class="section" id="members">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="memKicker">Community Directory</span>
+          <h2 data-i18n="memTitle">Coordination &amp; Members</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+          <p class="section-desc" data-i18n="memDesc">
+            Researchers from cantonal universities, ETH Zurich, universities of applied sciences, teacher education universities, and research policy institutions.
+          </p>
+          <button type="button" class="btn btn-primary open-member-modal" data-i18n="becomeMemberBtn">Become a Member</button>
+        </div>
+      </div>
+
+      <div class="coordination-banner">
+        <div class="coord-card">
+          <span class="meta-tag" data-i18n="coordTag">Network Coordinator</span>
+          <h3 style="font-family:var(--font-serif); margin: 4px 0 6px; font-size:1.35rem;">Pınar Eldemir</h3>
+          <p style="margin:0 0 10px; color:var(--ink-muted); font-size:0.92rem;" data-i18n="coordBio">
+            PhD Candidate, Università della Svizzera italiana (USI) · Coordinator since March 2026 (with support from Dr. Christian Leder, UZH).
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; font-size:0.86rem;">
+            <a href="mailto:pinar.eldemir@usi.ch"><strong>pinar.eldemir@usi.ch</strong></a>
+            <span>·</span>
+            <a href="https://search.usi.ch/en/people/917ef455ac48ea6aa70bc057c2790f83/eldemir-pinar" target="_blank" rel="noopener">USI Profile ↗</a>
+          </div>
+        </div>
+
+        <div class="coord-card coord-card-open">
+          <span class="meta-tag meta-tag-red" data-i18n="openTag">Open Call · Get Involved</span>
+          <h3 style="font-family:var(--font-serif); margin: 4px 0 6px; font-size:1.35rem;" data-i18n="openTitle">Co-Coordinator &amp; Working Groups</h3>
+          <p style="margin:0 0 10px; color:var(--ink-muted); font-size:0.92rem;" data-i18n="openBio">
+            The second co-coordinator position is currently open. We also welcome colleagues interested in joining the newsletter, communications/LinkedIn, or calls-monitoring working groups.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm open-member-modal" data-i18n="becomeMemberBtn">Become a Member</button>
+            <a href="mailto:pinar.eldemir@usi.ch?subject=REHES%20Co-Coordination" class="btn btn-outline btn-sm">Co-Coordinator Inquiry →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="member-controls">
+        <input type="search" id="memberSearch" class="search-input" placeholder="Search 67 members by name or institution..." aria-label="Search REHES members" />
+        <div class="filter-pills" id="memberFilters"></div>
+      </div>
+
+      <div class="members-grid" id="membersGrid"></div>
+    </div>
+  </section>
+
+  <!-- News & Events -->
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="newsKicker">Chronicle &amp; Announcements</span>
+          <h2 data-i18n="newsTitle">News &amp; Events Archive</h2>
+        </div>
+        <div class="filter-pills" id="newsFilters"></div>
+      </div>
+
+      <div class="news-list" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Research Mapping & Links -->
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="resKicker">Field Overview &amp; Ecosystem</span>
+          <h2 data-i18n="resTitle">Research Mapping &amp; Partner Links</h2>
+        </div>
+        <p class="section-desc" data-i18n="resDesc">
+          To strengthen the institutionalisation and visibility of research on higher education and science in Switzerland, REHES curates field mappings and links to Swiss and international centres.
+        </p>
+      </div>
+
+      <h3 style="font-family:var(--font-serif); font-size:1.4rem; margin:0 0 16px;" data-i18n="mappingsTitle">Mappings of Higher Education &amp; Science Research</h3>
+      <div class="grid-2" id="mappingsGrid" style="margin-bottom: 40px;"></div>
+
+      <h3 style="font-family:var(--font-serif); font-size:1.4rem; margin:0 0 16px;" data-i18n="linksTitle">Research Centres, Networks &amp; Professional Societies</h3>
+      <div class="grid-2" id="linksGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="kicker" data-i18n="contactKicker">Connect With REHES</span>
+          <h2 data-i18n="contactTitle">Contact &amp; Community Channels</h2>
+        </div>
+        <p class="section-desc" data-i18n="contactDesc">
+          Interested in becoming a member, sharing a publication, announcing a vacancy, or hosting a future REHES event? Reach out directly.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="meta-tag meta-tag-red" data-i18n="coordTag">Network Coordination</span>
+          <h3>Pınar Eldemir</h3>
+          <p>Coordinator, REHES<br />Università della Svizzera italiana (USI), Lugano</p>
+          <p><a href="mailto:pinar.eldemir@usi.ch"><strong>pinar.eldemir@usi.ch</strong></a></p>
+          <button type="button" class="btn btn-primary btn-sm open-member-modal" style="margin-top:8px;" data-i18n="becomeMemberBtn">Become a Member</button>
+        </div>
+
+        <div class="card">
+          <span class="meta-tag">Community Channels</span>
+          <h3>Mailing List &amp; LinkedIn</h3>
+          <p>Subscribe to receive the REHES newsletter and share calls with the Swiss higher education research community.</p>
+          <p>
+            <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener">Subscribe to Mailing List ↗</a><br />
+            <a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">REHES on LinkedIn ↗</a><br />
+            <a href="https://rehesnews.wordpress.com/" target="_blank" rel="noopener">REHES News Blog (Archive) ↗</a>
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="meta-tag">Founding Partner</span>
+          <h3>CHESS — University of Zurich</h3>
+          <p>Center for Higher Education and Science Studies<br />Plattenstrasse 54, 8032 Zürich</p>
+          <p>
+            <a href="https://www.chess.uzh.ch/" target="_blank" rel="noopener">chess.uzh.ch ↗</a><br />
+            <a href="https://www.rehes.uzh.ch/en.html" target="_blank" rel="noopener">Legacy UZH Archive ↗</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-mark" style="margin-bottom:14px;">REHES</span>
+          <p style="max-width:44ch; margin-top:12px;" data-i18n="footerDesc">
+            Research on Higher Education and Science in Switzerland — connecting researchers across Swiss universities, universities of applied sciences, teacher education institutions, and research centres.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about" data-i18n="navAbout">About &amp; Principles</a></li>
+            <li><a href="#newsletters" data-i18n="navNewsletters">Newsletters</a></li>
+            <li><a href="#conferences" data-i18n="navConferences">REHES I–VII Conferences</a></li>
+            <li><a href="#members" data-i18n="navMembers">Members Directory</a></li>
+            <li><a href="#resources" data-i18n="navResources">Research Mapping &amp; Links</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Channels</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">LinkedIn Page</a></li>
+            <li><a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener">Sympa Mailing List</a></li>
+            <li><a href="https://www.chess.uzh.ch/" target="_blank" rel="noopener">CHESS (UZH)</a></li>
+            <li><a href="mailto:pinar.eldemir@usi.ch">pinar.eldemir@usi.ch</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 REHES — Research on Higher Education and Science in Switzerland</span>
+        <span class="dev-credit"><span data-i18n="devCreditPrefix">Developed by</span> <a href="https://github.com/pinar-eldemir" target="_blank" rel="noopener">Pınar Eldemir</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Become a Member Modal -->
+  <div class="modal-backdrop" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="memberModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeMemberModal" aria-label="Close">×</button>
+      <span class="meta-tag meta-tag-red">REHES · CH</span>
+      <h3 id="memberModalTitle" data-i18n="modalTitle">Become a REHES Member</h3>
+      <p class="modal-subtitle" data-i18n="modalSubtitle">
+        Membership in REHES is open to researchers and doctoral candidates working on higher education and science in Switzerland (or with a strong connection to the Swiss system). Fill in your details below to send your membership request to the coordinator.
+      </p>
+
+      <form id="memberForm">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="mName" data-i18n="fieldName">Full Name</label>
+            <input type="text" id="mName" required placeholder="e.g. Dr. Alex Müller" />
+          </div>
+          <div class="form-group">
+            <label for="mTitle" data-i18n="fieldTitle">Academic Title / Position</label>
+            <input type="text" id="mTitle" placeholder="e.g. Postdoc / Prof. Dr." />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mInst" data-i18n="fieldInst">Institution / Affiliation</label>
+          <input type="text" id="mInst" required placeholder="e.g. University of Zurich / ETH / FHNW / USI" />
+        </div>
+
+        <div class="form-group">
+          <label for="mUrl" data-i18n="fieldUrl">Institutional Profile or ORCID URL (optional)</label>
+          <input type="url" id="mUrl" placeholder="https://..." />
+        </div>
+
+        <div class="form-group">
+          <label for="mTopics" data-i18n="fieldTopics">Research Interests (brief)</label>
+          <textarea id="mTopics" rows="2" placeholder="e.g. Higher education governance, academic careers, science policy..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="modalSendBtn">Send Membership Request via Email</button>
+          <button type="button" class="btn btn-outline" id="copyMemberRequest" data-i18n="modalCopyBtn">Copy Request Text</button>
+        </div>
+        <div class="copy-feedback" id="copyFeedback" data-i18n="modalCopied">Copied! Paste into an email to pinar.eldemir@usi.ch</div>
+      </form>
+
+      <div class="modal-mailing-note">
+        <span data-i18n="modalMailingNote">Don't forget to also subscribe to the REHES mailing list:</span>
+        <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener"><strong>chess.lists.uzh.ch/sympa/info/rehes-ch ↗</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/i18n.js"></script>
+  <script src="data/members.js"></script>
+  <script src="data/conferences.js"></script>
+  <script src="data/news.js"></script>
+  <script src="data/resources.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
