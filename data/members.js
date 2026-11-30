@@ -46,7 +46,7 @@ window.REHES_MEMBERS = [
   { name: "Otfried Jarren", title: "Prof. em. Dr.", institution: "UZH", url: "https://www.chess.uzh.ch/de/about/members/ojarren.html" },
   { name: "Ruth Jochum-Gasser", title: "Dr.", institution: "FHGR", url: "https://www.fhgr.ch/personen/person/jochum-gasser/" },
   { name: "David Johann", title: "Dr.", institution: "ETH Zürich", url: "https://library.ethz.ch/standorte-und-medien/fachgebiete/allgemeines-fachuebergreifendes.html" },
-  { name: "Stefan Joller", title: "Dr.", institution: "HWZ", url: null },
+  { name: "Stefan Joller", title: "Dr.", institution: "FHNW", url: "https://www.fhnw.ch/de/personen/stefan-joller" },
   { name: "Nicole Kaiser", title: "MA", institution: "econcept", url: "https://www.econcept.ch/de/uber-uns/team/nicole-kaiser/" },
   { name: "Sarah-Rebecca Kienast", title: "MA", institution: "Universität Mannheim", url: "http://www.institut-fuer-mittelstandsforschung.de/digitalisierung/rebecca-kienast" },
   { name: "Peter Klaver", title: "Prof. Dr.", institution: "HfH", url: "https://www.hfh.ch/de/die-hfh/who-is-who/peter_klaver/" },
