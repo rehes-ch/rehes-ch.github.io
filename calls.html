@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Calls: Positions, Papers &amp; Events — REHES</title>
+  <meta name="description" content="REHES Opportunities Agent — Higher education & science studies positions, calls for chapters/articles, and events across Switzerland, Europe, and the world." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <a href="index.html">← Back to REHES Home</a>
+      <div class="utility-links">
+        <a href="https://www.linkedin.com/company/104553298/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://chess.lists.uzh.ch/sympa/info/rehes-ch" target="_blank" rel="noopener">Mailing List</a>
+        <a href="mailto:pinar.eldemir@usi.ch?subject=Submit%20a%20Call%20to%20REHES">Submit a Call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clean Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="REHES Home">
+        <span class="brand-mark">REHES</span>
+        <span class="brand-text">
+          <span class="brand-title">Open Calls &amp; Opportunities</span>
+          <span class="brand-sub">Higher Education &amp; Science · CH · Europe · World</span>
+        </span>
+      </a>
+
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary btn-sm" id="generateRoundupBtn">Generate Weekly LinkedIn PNG ↓</button>
+        <a href="index.html" class="btn btn-outline btn-sm">← Main Page</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dedicated Calls Workspace -->
+  <main class="section" style="padding-top:44px; min-height:76vh;">
+    <div class="container">
+      <div class="calls-sub-header" style="margin-bottom:26px;">
+        <div>
+          <span class="kicker">REHES Opportunities Agent · Updated Weekly</span>
+          <h1 style="font-family:var(--font-serif); font-size:clamp(1.9rem, 3.2vw, 2.5rem); margin:4px 0 8px; line-height:1.15;">
+            Positions, Calls for Papers &amp; Events
+          </h1>
+          <p class="calls-sub-desc">
+            Curated and automatically monitored higher education and science studies opportunities across Switzerland, Europe, and worldwide. Click <strong>PNG ↓</strong> on any item — or <strong>Generate Weekly LinkedIn PNG</strong> above — to export a ready-to-post graphic.
+          </p>
+        </div>
+      </div>
+
+      <div class="calls-tabs-bar" id="callsCategoryTabs" role="tablist"></div>
+
+      <div class="calls-toolbar">
+        <div class="filter-pills" id="callsRegionPills"></div>
+        <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+          <span class="agent-status-inline"><span class="agent-dot"></span><span id="callsAgentStatus">Active</span></span>
+          <input type="search" id="callsSearch" class="search-input search-input-sm" placeholder="Filter calls..." aria-label="Search calls" />
+        </div>
+      </div>
+
+      <div class="calls-list" id="callsGrid"></div>
+    </div>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer" style="padding:28px 0;">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 REHES — Research on Higher Education and Science in Switzerland</span>
+        <span class="dev-credit">Developed by <a href="https://github.com/pinar-eldemir" target="_blank" rel="noopener">Pınar Eldemir</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LinkedIn Graphic Studio Modal -->
+  <div class="modal-backdrop" id="linkedinStudioModal" role="dialog" aria-modal="true" aria-labelledby="studioModalTitle">
+    <div class="modal-dialog studio-dialog">
+      <button type="button" class="modal-close" id="closeStudioModal" aria-label="Close">×</button>
+      <span class="meta-tag meta-tag-red">#REHESWeeklyTuesday · LinkedIn Studio</span>
+      <h3 id="studioModalTitle">Downloadable LinkedIn Graphic &amp; Caption</h3>
+      <p class="modal-subtitle">Choose format and theme, download the PNG, and copy the ready-to-paste LinkedIn post.</p>
+
+      <div class="studio-layout">
+        <div class="studio-canvas-wrap">
+          <canvas id="linkedinCanvas"></canvas>
+        </div>
+        <div class="studio-controls">
+          <div class="form-row-2" style="margin-bottom:12px;">
+            <div class="form-group" style="margin:0;">
+              <label for="studioFormat">Image Format</label>
+              <select id="studioFormat">
+                <option value="square">Square (1200 × 1200)</option>
+                <option value="portrait">Portrait (1080 × 1350)</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin:0;">
+              <label for="studioTheme">Theme</label>
+              <select id="studioTheme">
+                <option value="swiss">Swiss Paper (Light)</option>
+                <option value="navy">REHES Navy (Dark)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="linkedinCaptionBox">Ready-to-Paste LinkedIn Post</label>
+            <textarea id="linkedinCaptionBox" rows="9"></textarea>
+          </div>
+
+          <div class="modal-actions">
+            <a id="downloadLinkedinPng" href="#" download="REHES-LinkedIn.png" class="btn btn-primary">Download PNG ↓</a>
+            <button type="button" class="btn btn-outline" id="copyLinkedinCaption">Copy Caption</button>
+          </div>
+          <div class="copy-feedback" id="studioCopyFeedback">Caption copied to clipboard!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/calls.js"></script>
+  <script src="linkedin-studio.js"></script>
+</body>
+</html>
