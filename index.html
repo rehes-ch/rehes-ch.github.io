@@ -43,9 +43,9 @@
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">Menu</button>
 
       <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
-        <a href="#calls" data-i18n="navCalls">Calls</a>
         <a href="#about" data-i18n="navAbout">About</a>
         <a href="#newsletters" data-i18n="navNewsletters">Newsletters</a>
+        <a href="#calls" data-i18n="navCalls">Calls</a>
         <a href="#conferences" data-i18n="navConferences">Conferences</a>
         <a href="#members" data-i18n="navMembers">Members</a>
         <a href="#news" data-i18n="navNews">News &amp; Events</a>
@@ -105,42 +105,6 @@
           <a href="REHES-Newsletter-Issue-2-2026-EN.pdf" download class="btn btn-outline nl-pdf-link">PDF ↓</a>
         </div>
       </aside>
-    </div>
-  </section>
-
-  <!-- Calls & Opportunities Agent Hub -->
-  <section class="section" id="calls">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <span class="kicker" data-i18n="callsKicker">REHES Opportunities Agent · CH · Europe · World</span>
-          <h2 data-i18n="callsTitle">Open Calls: Positions, Papers &amp; Events</h2>
-        </div>
-        <p class="section-desc" data-i18n="callsDesc">
-          Automatically monitored higher education &amp; science studies positions, calls for chapters/articles, and conferences — with built-in downloadable LinkedIn graphics for #REHESWeeklyTuesday.
-        </p>
-      </div>
-
-      <div class="agent-bar">
-        <div class="agent-status">
-          <span class="agent-dot"></span>
-          <span id="callsAgentStatus">REHES Opportunities Agent · Active</span>
-        </div>
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary btn-sm" id="generateRoundupBtn" data-i18n="callsRoundupBtn">Generate Weekly LinkedIn Image (PNG) ↓</button>
-          <a href="mailto:pinar.eldemir@usi.ch?subject=Submit%20a%20Call%20to%20REHES" class="btn btn-outline btn-sm">Submit a Call</a>
-        </div>
-      </div>
-
-      <div class="calls-controls">
-        <div class="calls-controls-row">
-          <div class="filter-pills" id="callsCategoryTabs"></div>
-          <input type="search" id="callsSearch" class="search-input" placeholder="Search positions, journals, conferences..." aria-label="Search calls" />
-        </div>
-        <div class="filter-pills" id="callsRegionPills"></div>
-      </div>
-
-      <div class="calls-grid" id="callsGrid"></div>
     </div>
   </section>
 
@@ -251,6 +215,35 @@
 
       <h3 style="font-family:var(--font-serif); font-size:1.3rem; margin: 0 0 14px;" data-i18n="nlArchiveTitle">Historical Newsletter Archive (2020–2024 · UZH PDFs)</h3>
       <div class="newsletter-archive-grid" id="newsletterArchiveGrid"></div>
+
+      <!-- Open Calls Subsection -->
+      <div class="calls-subsection" id="calls">
+        <div class="calls-sub-header">
+          <div>
+            <span class="kicker" data-i18n="callsKicker">REHES Opportunities Agent · CH · Europe · World</span>
+            <h3 class="calls-sub-title" data-i18n="callsTitle">Open Calls: Positions, Papers &amp; Events</h3>
+            <p class="calls-sub-desc" data-i18n="callsDesc">
+              Monitored higher education &amp; science studies positions, calls for chapters/articles, and conferences — with downloadable LinkedIn graphics for #REHESWeeklyTuesday.
+            </p>
+          </div>
+          <div class="calls-sub-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="generateRoundupBtn" data-i18n="callsRoundupBtn">Weekly LinkedIn PNG ↓</button>
+            <a href="mailto:pinar.eldemir@usi.ch?subject=Submit%20a%20Call%20to%20REHES" class="btn btn-outline btn-sm">Submit a Call</a>
+          </div>
+        </div>
+
+        <div class="calls-tabs-bar" id="callsCategoryTabs" role="tablist"></div>
+
+        <div class="calls-toolbar">
+          <div class="filter-pills" id="callsRegionPills"></div>
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span class="agent-status-inline"><span class="agent-dot"></span><span id="callsAgentStatus">Active</span></span>
+            <input type="search" id="callsSearch" class="search-input search-input-sm" placeholder="Filter calls..." aria-label="Search calls" />
+          </div>
+        </div>
+
+        <div class="calls-list" id="callsGrid"></div>
+      </div>
     </div>
   </section>
 
