@@ -45,7 +45,7 @@
       <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
         <a href="#about" data-i18n="navAbout">About</a>
         <a href="#newsletters" data-i18n="navNewsletters">Newsletters</a>
-        <a href="#calls" data-i18n="navCalls">Calls</a>
+        <a href="calls.html" data-i18n="navCalls" style="color:var(--red); font-weight:600;">Open Calls</a>
         <a href="#conferences" data-i18n="navConferences">Conferences</a>
         <a href="#members" data-i18n="navMembers">Members</a>
         <a href="#news" data-i18n="navNews">News &amp; Events</a>
@@ -215,35 +215,6 @@
 
       <h3 style="font-family:var(--font-serif); font-size:1.3rem; margin: 0 0 14px;" data-i18n="nlArchiveTitle">Historical Newsletter Archive (2020–2024 · UZH PDFs)</h3>
       <div class="newsletter-archive-grid" id="newsletterArchiveGrid"></div>
-
-      <!-- Open Calls Subsection -->
-      <div class="calls-subsection" id="calls">
-        <div class="calls-sub-header">
-          <div>
-            <span class="kicker" data-i18n="callsKicker">REHES Opportunities Agent · CH · Europe · World</span>
-            <h3 class="calls-sub-title" data-i18n="callsTitle">Open Calls: Positions, Papers &amp; Events</h3>
-            <p class="calls-sub-desc" data-i18n="callsDesc">
-              Monitored higher education &amp; science studies positions, calls for chapters/articles, and conferences — with downloadable LinkedIn graphics for #REHESWeeklyTuesday.
-            </p>
-          </div>
-          <div class="calls-sub-actions">
-            <button type="button" class="btn btn-primary btn-sm" id="generateRoundupBtn" data-i18n="callsRoundupBtn">Weekly LinkedIn PNG ↓</button>
-            <a href="mailto:pinar.eldemir@usi.ch?subject=Submit%20a%20Call%20to%20REHES" class="btn btn-outline btn-sm">Submit a Call</a>
-          </div>
-        </div>
-
-        <div class="calls-tabs-bar" id="callsCategoryTabs" role="tablist"></div>
-
-        <div class="calls-toolbar">
-          <div class="filter-pills" id="callsRegionPills"></div>
-          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-            <span class="agent-status-inline"><span class="agent-dot"></span><span id="callsAgentStatus">Active</span></span>
-            <input type="search" id="callsSearch" class="search-input search-input-sm" placeholder="Filter calls..." aria-label="Search calls" />
-          </div>
-        </div>
-
-        <div class="calls-list" id="callsGrid"></div>
-      </div>
     </div>
   </section>
 
@@ -492,58 +463,11 @@
     </div>
   </div>
 
-  <!-- LinkedIn Graphic Studio Modal -->
-  <div class="modal-backdrop" id="linkedinStudioModal" role="dialog" aria-modal="true" aria-labelledby="studioModalTitle">
-    <div class="modal-dialog studio-dialog">
-      <button type="button" class="modal-close" id="closeStudioModal" aria-label="Close">×</button>
-      <span class="meta-tag meta-tag-red">#REHESWeeklyTuesday · LinkedIn Studio</span>
-      <h3 id="studioModalTitle">Downloadable LinkedIn Graphic &amp; Caption</h3>
-      <p class="modal-subtitle">Customize format and theme, download the crisp PNG, and copy the ready-to-paste LinkedIn post.</p>
-
-      <div class="studio-layout">
-        <div class="studio-canvas-wrap">
-          <canvas id="linkedinCanvas"></canvas>
-        </div>
-        <div class="studio-controls">
-          <div class="form-row-2" style="margin-bottom:12px;">
-            <div class="form-group" style="margin:0;">
-              <label for="studioFormat">Image Format</label>
-              <select id="studioFormat">
-                <option value="square">Square (1200 × 1200)</option>
-                <option value="portrait">Portrait (1080 × 1350)</option>
-              </select>
-            </div>
-            <div class="form-group" style="margin:0;">
-              <label for="studioTheme">Theme</label>
-              <select id="studioTheme">
-                <option value="swiss">Swiss Paper (Light)</option>
-                <option value="navy">REHES Navy (Dark)</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="linkedinCaptionBox">Ready-to-Paste LinkedIn Post</label>
-            <textarea id="linkedinCaptionBox" rows="9"></textarea>
-          </div>
-
-          <div class="modal-actions">
-            <a id="downloadLinkedinPng" href="#" download="REHES-LinkedIn.png" class="btn btn-primary">Download PNG ↓</a>
-            <button type="button" class="btn btn-outline" id="copyLinkedinCaption">Copy Caption</button>
-          </div>
-          <div class="copy-feedback" id="studioCopyFeedback">Caption copied to clipboard!</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <script src="data/i18n.js"></script>
-  <script src="data/calls.js"></script>
   <script src="data/members.js"></script>
   <script src="data/conferences.js"></script>
   <script src="data/news.js"></script>
   <script src="data/resources.js"></script>
   <script src="app.js"></script>
-  <script src="linkedin-studio.js"></script>
 </body>
 </html>
