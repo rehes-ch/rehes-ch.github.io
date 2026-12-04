@@ -349,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ctx.fillRect(pad, H - 104, W - pad * 2, 2);
     ctx.fillStyle = ink;
     ctx.font = "600 22px 'JetBrains Mono', monospace";
-    ctx.fillText("rehes-ch.github.io/#calls", pad, H - 56);
+    ctx.fillText("rehes-ch.github.io/calls.html", pad, H - 56);
     ctx.fillStyle = muted;
     ctx.font = "500 20px Inter, Arial, sans-serif";
     ctx.textAlign = "right";
@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", () => {
         it.summary,
         "",
         `Details: ${it.url}`,
-        `More calls in higher education & science: https://rehes-ch.github.io/#calls`,
+        `More calls in higher education & science: https://rehes-ch.github.io/calls.html`,
         "",
         "#REHES #HigherEducationResearch #SwissHigherEducation #SciencePolicy #AcademicJobs"
       ].join("\n");
@@ -398,7 +398,7 @@ document.addEventListener("DOMContentLoaded", () => {
       bullets,
       "",
       "Browse all open calls and deadlines on the REHES portal:",
-      "https://rehes-ch.github.io/#calls",
+      "https://rehes-ch.github.io/calls.html",
       "",
       "Have a call, vacancy, or event to share? Write to pinar.eldemir@usi.ch.",
       "",
