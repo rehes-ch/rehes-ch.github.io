@@ -1,0 +1,37 @@
+name: REHES Opportunities Agent (Weekly Update)
+
+on:
+  schedule:
+    # Runs every Monday at 06:00 UTC (07:00 CET) ahead of #REHESWeeklyTuesday
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-calls:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run REHES Opportunities Agent
+        run: python scripts/rehes_calls_agent.py
+
+      - name: Commit updated calls feed if changed
+        run: |
+          git config user.name "REHES Agent"
+          git config user.email "pinar.eldemir@usi.ch"
+          git add data/calls.json data/calls.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(agent): update higher education calls & opportunities"
+            git push
+          else
+            echo "No changes to commit."
+          fi
