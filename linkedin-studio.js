@@ -22,20 +22,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const studioThemeSelect = document.getElementById("studioTheme");
 
   if (statusEl) {
-    statusEl.textContent = `${callsData.agentStatus} · ${callsData.items.length} active calls`;
+    statusEl.textContent = `Updated ${callsData.lastUpdated}`;
   }
 
-  let activeCategory = "all";
+  let activeCategory = "positions";
   let activeRegion = "all";
   let searchQuery = "";
   let currentStudioMode = "roundup"; // "single" | "roundup"
   let currentStudioItem = null;
 
   const CATEGORIES = [
-    { key: "all", label: "All Calls" },
-    { key: "positions", label: "Positions & Fellowships" },
+    { key: "positions", label: "Positions" },
     { key: "publications", label: "Papers & Chapters" },
-    { key: "events", label: "Events & Conferences" }
+    { key: "events", label: "Events & Conferences" },
+    { key: "all", label: "All" }
   ];
 
   const REGIONS = [
@@ -80,10 +80,13 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const renderFilters = () => {
-    catTabs.innerHTML = CATEGORIES.map(
-      (c) =>
-        `<button class="filter-pill ${c.key === activeCategory ? "active" : ""}" data-cat="${c.key}">${c.label}</button>`
-    ).join("");
+    catTabs.innerHTML = CATEGORIES.map((c) => {
+      const count =
+        c.key === "all"
+          ? callsData.items.length
+          : callsData.items.filter((i) => i.category === c.key).length;
+      return `<button class="calls-tab-btn ${c.key === activeCategory ? "active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${c.key === activeCategory}">${c.label}<span class="calls-tab-count">(${count})</span></button>`;
+    }).join("");
     catTabs.querySelectorAll("button").forEach((b) =>
       b.addEventListener("click", () => {
         activeCategory = b.dataset.cat;
@@ -108,7 +111,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const renderCalls = () => {
     const items = getFilteredItems();
     if (!items.length) {
-      callsGrid.innerHTML = `<p style="color:var(--ink-soft); grid-column:1/-1;">No calls match the current filter.</p>`;
+      callsGrid.innerHTML = `<div style="padding:24px; color:var(--ink-soft);">No calls match the current filter.</div>`;
       return;
     }
 
@@ -116,24 +119,24 @@ document.addEventListener("DOMContentLoaded", () => {
       .map((item) => {
         const badge = getDeadlineBadge(item.deadline);
         return `
-          <article class="call-card">
-            <div>
-              <div class="call-card-top">
-                <span class="meta-tag ${item.region === "CH" ? "meta-tag-red" : ""}" style="margin:0;">
-                  ${item.region} · ${CAT_LABELS[item.category] || item.category}
-                </span>
-                <span class="deadline-pill ${badge.urgent ? "deadline-urgent" : ""}">${badge.text}</span>
-              </div>
-              <h3 class="call-title">${item.title}</h3>
-              <div class="call-org">${item.organization} · ${item.location}</div>
-              <div class="call-deadline-line"><strong>Deadline:</strong> ${item.deadlineLabel}</div>
-              <p class="call-summary">${item.summary}</p>
+          <div class="call-row">
+            <div class="call-row-region">
+              <span class="region-badge ${item.region === "CH" ? "region-badge-ch" : ""}">${item.region}</span>
             </div>
-            <div class="call-actions">
+            <div class="call-row-main">
+              <h4 class="call-row-title">${item.title}</h4>
+              <div class="call-row-meta">${item.organization} · ${item.location}</div>
+              <p class="call-row-summary">${item.summary}</p>
+            </div>
+            <div class="call-row-deadline">
+              <span>${item.deadlineLabel}</span>
+              <span class="deadline-pill ${badge.urgent ? "deadline-urgent" : ""}">${badge.text}</span>
+            </div>
+            <div class="call-row-actions">
               <a href="${item.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Details ↗</a>
-              <button type="button" class="btn btn-navy btn-sm single-png-btn" data-id="${item.id}">LinkedIn PNG ↓</button>
+              <button type="button" class="btn btn-navy btn-sm single-png-btn" data-id="${item.id}">PNG ↓</button>
             </div>
-          </article>
+          </div>
         `;
       })
       .join("");
