@@ -9,6 +9,27 @@ document.addEventListener("DOMContentLoaded", () => {
   const regionPills = document.getElementById("callsRegionPills");
   const searchInput = document.getElementById("callsSearch");
   const roundupBtn = document.getElementById("generateRoundupBtn");
+  const exitCoordBtn = document.getElementById("exitCoordinatorBtn");
+
+  // Private Coordinator Mode (visible only to Pınar via ?coordinator=pinar)
+  const urlParams = new URLSearchParams(window.location.search);
+  if (urlParams.get("coordinator") === "pinar") {
+    localStorage.setItem("rehes_coordinator", "1");
+  }
+  const isCoordinator = localStorage.getItem("rehes_coordinator") === "1";
+
+  if (isCoordinator) {
+    document.querySelectorAll(".coordinator-only").forEach((el) => {
+      el.style.display = "inline-flex";
+    });
+  }
+
+  if (exitCoordBtn) {
+    exitCoordBtn.addEventListener("click", () => {
+      localStorage.removeItem("rehes_coordinator");
+      window.location.href = window.location.pathname;
+    });
+  }
 
   // LinkedIn Studio Modal elements
   const studioModal = document.getElementById("linkedinStudioModal");
@@ -134,7 +155,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="call-row-actions">
               <a href="${item.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Details ↗</a>
-              <button type="button" class="btn btn-navy btn-sm single-png-btn" data-id="${item.id}">PNG ↓</button>
+              ${isCoordinator ? `<button type="button" class="btn btn-navy btn-sm single-png-btn" data-id="${item.id}">PNG ↓</button>` : ""}
             </div>
           </div>
         `;
