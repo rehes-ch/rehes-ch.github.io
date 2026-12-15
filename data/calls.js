@@ -1,25 +1,8 @@
 // Auto-generated from data/calls.json by scripts/rehes_calls_agent.py
 window.REHES_CALLS = {
-  "lastUpdated": "2026-12-07",
-  "agentStatus": "Active · Updated 2026-12-07 (Mondays 07:00 CET)",
+  "lastUpdated": "2026-12-15",
+  "agentStatus": "Active · Updated 2026-12-15 (Mondays 07:00 CET)",
   "items": [
-    {
-      "id": "pub-world-igi-ai-leadership",
-      "category": "publications",
-      "region": "World",
-      "title": "Call for Chapters: The Future of Higher Education Leadership in the Age of AI",
-      "organization": "IGI Global Scientific Publishing",
-      "location": "Edited Volume (2027)",
-      "deadline": "2026-12-13",
-      "deadlineLabel": "13 December 2026",
-      "summary": "Call for book chapters exploring university leadership, digital governance, and global transformation in the age of generative AI.",
-      "url": "https://www.igi-global.com/",
-      "tags": [
-        "Book Chapter",
-        "AI & Leadership"
-      ],
-      "curated": true
-    },
     {
       "id": "pos-ch-hsg-optime",
       "category": "positions",
